@@ -1,4 +1,4 @@
-# TorNET - Flutter Assignment
+#  Flutter Assignment
 
 A professional Flutter application built with BLoC state management, featuring authentication, today's matches, and live score updates via WebSocket.
 
